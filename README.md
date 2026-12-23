@@ -41,7 +41,7 @@ characteristics and smoking behavior.
 
 ## Exploratory Data Analysis
 
-![Smoking Probability by Income](smoking by income.jpg)
+![Smoking Probability by Income](smoking_by_income.jpg)
 
 Weighted smoking prevalence by family income:
 
